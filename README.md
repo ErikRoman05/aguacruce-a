@@ -56,7 +56,7 @@ Esto se logra mediante:
 
 ### 🛒 Carrito de Compras
 
-![Carrito](screencapture-localhost-Aguacrucena2-carrito-php-2025-09-08-15_10_12 (1).png)
+![Carrito](screencapture-localhost-Aguacrucena2-carrito-php-2025-09-08-15_10_12.png)
 
 ### 🛠️ Panel de Administración
 
