@@ -52,7 +52,7 @@ Esto se logra mediante:
 
 ### 🏠 Página Principal del Usuario
 
-![Página principal](./screenshots/home-user.png)
+![Página principal](screencapture-localhost-Aguacrucena2-2025-09-08-15_07_19.png)
 
 ### 🛒 Carrito de Compras
 
