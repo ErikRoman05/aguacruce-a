@@ -60,16 +60,4 @@ Esto se logra mediante:
 
 ### 🛠️ Panel de Administración
 
-![Panel de Administración](./screenshots/admin-dashboard.png)
-
-### 📱 Vista en Móvil
-
-![Vista móvil](./screenshots/mobile-view.png)
-
----
-
-## 📦 Instalación y Configuración
-
-1. Clona este repositorio:
-   ```bash
-   git clone https://github.com/tuusuario/agua-crucena.git
+![Panel de Administración](screencapture-localhost-Aguacrucena2-panel-administracion-php-2025-09-08-15_10_45.png)
