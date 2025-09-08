@@ -1,14 +1,14 @@
 # 💧 Sistema de Gestión de Pedidos - Agua Cruceña
 
-Este proyecto es un **sistema de gestión de pedidos** para la empresa **Agua Cruceña**, una plataforma web que permite a los usuarios comprar agua embotellada en línea. Los administradores tienen acceso a un panel para gestionar productos, usuarios y pedidos de forma eficiente.
+Este proyecto es un **sistema de gestión de pedidos** para **Agua Cruceña**, una plataforma web que permite a los usuarios comprar agua embotellada en línea. Los administradores tienen acceso a un panel para gestionar productos, usuarios y pedidos de forma eficiente.
 
 ---
 
 ## 🚀 Tecnologías Utilizadas
 
-- **HTML** – Estructura de las páginas web.
-- **CSS** – Estilos personalizados para la interfaz.
-- **Bootstrap** – Framework CSS para diseño responsivo.
+- **HTML5** – Estructura de las páginas web.
+- **CSS3** – Estilos personalizados para la interfaz.
+- **Bootstrap** – Framework CSS para diseño responsivo y adaptable.
 - **JavaScript (AJAX)** – Interacción dinámica sin recargar la página.
 - **PHP** – Lógica del servidor, autenticación y manejo de sesiones.
 - **MySQL / XAMPP** – Base de datos y entorno de desarrollo local.
@@ -32,9 +32,23 @@ Este proyecto es un **sistema de gestión de pedidos** para la empresa **Agua Cr
 
 ---
 
+## 📱 Diseño Responsivo
+
+El sistema está diseñado para ser **100% responsivo**, permitiendo una experiencia de usuario fluida desde **teléfonos móviles**, **tablets** y **escritorios**.
+
+Esto se logra mediante:
+
+- Uso de **Bootstrap** y sus componentes responsivos.
+- Estilos CSS personalizados para mejorar la presentación.
+- Layouts adaptables según el tamaño de pantalla.
+
+> ¡Tu pedido de agua, desde cualquier dispositivo!
+
+---
+
 ## 🖼️ Capturas de Pantalla
 
-> 📌 Asegúrate de subir las imágenes en una carpeta como `/screenshots` o `/assets/images`.
+> 📌 Asegúrate de colocar tus imágenes en la carpeta `/screenshots` o la que prefieras.
 
 ### 🏠 Página Principal del Usuario
 
@@ -48,13 +62,14 @@ Este proyecto es un **sistema de gestión de pedidos** para la empresa **Agua Cr
 
 ![Panel de Administración](./screenshots/admin-dashboard.png)
 
+### 📱 Vista en Móvil
+
+![Vista móvil](./screenshots/mobile-view.png)
+
 ---
 
 ## 📦 Instalación y Configuración
 
 1. Clona este repositorio:
-   ```bash
-   git clone https://github.com/tuusuario/agua-crucena.git
-
    ```bash
    git clone https://github.com/tuusuario/agua-crucena.git
